@@ -1,0 +1,9 @@
+step,action,device,tool_pref,hands_pref,notes
+1,openclose,pc_case,screwdriver,2.0,remove side panel
+2,attach,motherboard,adjustable spanner,1.0,check for visible damage
+3,cut,cable,adjustable spanner,1.0,remove damaged cables
+4,attach,new_cable,adjustable spanner,2.0,connect new cables
+5,plug,power_supply,adjustable spanner,1.0,connect power supply
+6,measuring,voltage,adjustable spanner,1.0,check voltage levels
+7,openclose,pc_case,screwdriver,2.0,secure side panel
+8,attach,computer,adjustable spanner,1.0,turn on and test functionality

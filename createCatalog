@@ -1,0 +1,2 @@
+run this code:
+python -m src.build_catalog --clips-root data/clips_root --out data/catalog.csv

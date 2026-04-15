@@ -1,0 +1,30 @@
+{
+  "actions": [
+    "attach",
+    "click",
+    "cover",
+    "cut",
+    "gh010204",
+    "hammering",
+    "lift",
+    "measuring",
+    "openclose",
+    "piping",
+    "plug",
+    "screw"
+  ],
+  "devices": [],
+  "tools": [
+    "adjustable spanner",
+    "hammer",
+    "plier",
+    "ratchet",
+    "screwdriver",
+    "tapemeasure"
+  ],
+  "hands": [
+    "1.0",
+    "2.0",
+    "3.0"
+  ]
+}

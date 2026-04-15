@@ -1,0 +1,9 @@
+step,action,location,tool_pref,hands_pref,notes,clip_id_override
+1,attach,Not Yet,,1,Secure tightly,
+2,measuring,Not Yet,tapemeasure,2,Measure twice,
+3,click,Not Yet,,1,Confirm device powers on,
+4,cover,Not Yet,,,Align edges before pressing,
+5,piping,Not Yet,ratchet,,Align properly gently,
+6,cut,Not Yet,pliers,2,Do gently to avoid damage,
+7,screw,Not Yet,,,"Cross-tighten for balance",
+8,openclose,Not Yet,,1,Write QA-2025 clearly,

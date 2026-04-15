@@ -1,0 +1,5 @@
+this will set path, run the local memory, activate ai, run the ai generated workflow
+cd "C:\Users\shaher\Desktop\Image_Processing_Project-AI"
+python -m src.build_ai_memory
+python -m src.ai_generate_workflow
+python -m src.synth_workflow --catalog data/catalog.csv --script data/scripts/ai_generated_workflow.csv --out outputs/ai_run1.mp4

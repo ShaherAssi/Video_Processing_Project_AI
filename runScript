@@ -1,0 +1,2 @@
+run this to create a video for the choosen workflow, replace the X in runX with a number:
+python -m src.synth_workflow --catalog data/catalog.csv --script data/scripts/my_workflow.csv --out outputs/runX.mp4
